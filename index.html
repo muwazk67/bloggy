@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bloggy</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #f0f0f0, #fafafa);
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    header {
+      background-color: #ac42ac;
+      padding: 20px 0;
+      margin-bottom: 30px;
+    }
+
+    h2 {
+      text-align: center;
+      color: black;
+    }
+
+    .navbar-nav .nav-link {
+      color: black;
+      font-weight: 600;
+    }
+
+    .navbar-nav .nav-link:hover,
+    .navbar-nav .nav-link.active {
+      color: white;
+    }
+
+    .search-bar {
+      margin: 20px auto 40px;
+      max-width: 500px;
+    }
+
+    /* Fixed size blog card styles with proper spacing */
+    .blog-card {
+      width: 100%;
+      min-height: 480px;
+      border: 1px solid #ddd;
+      padding: 25px 20px 20px 20px;
+      border-radius: 12px;
+      background-color: #fff;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .blog-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .blog-card h2 {
+      margin-bottom: 12px;
+      font-size: 1.6rem;
+      color: #333;
+    }
+
+    .blog-card p {
+      flex-grow: 1;
+      margin-bottom: 15px;
+      color: #555;
+      line-height: 1.4;
+    }
+
+    .blog-card img {
+      width: 100%;
+      max-height: 220px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      transition: transform 0.3s ease;
+    }
+
+    .blog-card:hover img {
+      transform: scale(1.05);
+    }
+
+    .read-more {
+      align-self: flex-start;
+      margin-top: auto;
+      padding: 8px 16px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2 style="color: aqua;">Bloggy</h2>
+    <nav class="navbar navbar-expand-lg navbar-light">
+      <div class="container-fluid justify-content-center">
+        <ul class="navbar-nav gap-3">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="post.html">Blogs</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <!-- Search Bar -->
+      <div class="row justify-content-center">
+        <div class="search-bar">
+          <input type="text" class="form-control" id="searchInput" placeholder="Search blogs...">
+        </div>
+      </div>
+
+      <!-- Blog Cards -->
+      <div class="row" id="blogContainer">
+        <div class="col-12 col-md-6 col-lg-4 blog-item animate__animated animate__fadeInUp">
+          <div class="blog-card">
+            <h2>The Wonders of Space</h2>
+            <p>Explore black holes, galaxies, and the endless universe in this article.</p>
+            <img src="images/1.jpg" alt="Space image">
+            <a href="https://en.wikipedia.org/wiki/Outer_space" class="btn btn-primary read-more" data-bs-toggle="tooltip" title="Go to Wikipedia" target="_blank">Read More</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 blog-item animate__animated animate__fadeInUp">
+          <div class="blog-card">
+            <h2>Climate Change and You</h2>
+            <p>Understand how climate change affects your life and what you can do to help.</p>
+            <img src="images/2.jpg" alt="Climate image">
+            <a href="https://en.wikipedia.org/wiki/Climate_change" class="btn btn-primary read-more" data-bs-toggle="tooltip" title="Go to Wikipedia" target="_blank">Read More</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 blog-item animate__animated animate__fadeInUp">
+          <div class="blog-card">
+            <h2>The Science of Sleep</h2>
+            <p>Discover what happens to your body and brain during sleep and why it's important.</p>
+            <img src="images/3.jpg" alt="Sleep image">
+            <a href="https://en.wikipedia.org/wiki/Sleep" class="btn btn-primary read-more" data-bs-toggle="tooltip" title="Go to Wikipedia" target="_blank">Read More</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 blog-item animate__animated animate__fadeInUp">
+          <div class="blog-card">
+            <h2>AI in Everyday Life</h2>
+            <p>Smart assistants, recommendation engines – AI is already part of your routine.</p>
+            <img src="images/4.jpg" alt="AI image">
+            <a href="https://en.wikipedia.org/wiki/Artificial_intelligence" class="btn btn-primary read-more" data-bs-toggle="tooltip" title="Go to Wikipedia" target="_blank">Read More</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 blog-item animate__animated animate__fadeInUp">
+          <div class="blog-card">
+            <h2>Inside the Human Brain</h2>
+            <p>A quick dive into how the brain works — from neurons to neurotransmitters.</p>
+            <img src="images/5.jpg" alt="Brain image">
+            <a href="https://en.wikipedia.org/wiki/Human_brain" class="btn btn-primary read-more" data-bs-toggle="tooltip" title="Go to Wikipedia" target="_blank">Read More</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 blog-item animate__animated animate__fadeInUp">
+          <div class="blog-card">
+            <h2>Renewable Energy Explained</h2>
+            <p>Learn the basics of solar, wind, and other renewable energy sources shaping our future.</p>
+            <img src="images/6.jpg" alt="Energy image">
+            <a href="https://en.wikipedia.org/wiki/Renewable_energy" class="btn btn-primary read-more" data-bs-toggle="tooltip" title="Go to Wikipedia" target="_blank">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Bootstrap JS + Tooltip Init -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // Search Filter
+    const searchInput = document.getElementById('searchInput');
+    const blogItems = document.querySelectorAll('.blog-item');
+
+    searchInput.addEventListener('input', function () {
+      const query = this.value.toLowerCase();
+      blogItems.forEach(item => {
+        const title = item.querySelector('h2').textContent.toLowerCase();
+        item.style.display = title.includes(query) ? 'block' : 'none';
+      });
+    });
+
+    // Initialize Bootstrap Tooltips
+    const tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+    const tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+      return new bootstrap.Tooltip(tooltipTriggerEl);
+    });
+  </script>
+
+</body>
+</html>

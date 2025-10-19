@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bloggy</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f5f5f5;
+    }
+
+    header {
+      background-color: #ac42ac;
+      padding: 20px 0;
+      margin-bottom: 30px;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+
+    h2.title {
+      text-align: center;
+      color: aqua;
+      font-weight: bold;
+      margin: 0;
+    }
+
+    .navbar-nav .nav-link {
+      color: black;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    .navbar-nav .nav-link:hover,
+    .navbar-nav .nav-link.active {
+      color: whitesmoke;
+    }
+
+    .search-bar {
+      margin: 20px auto;
+      max-width: 600px;
+    }
+
+    .blog-card {
+      border: 1px solid #ddd;
+      padding: 20px;
+      border-radius: 12px;
+      margin-bottom: 30px;
+      background-color: #fff;
+      height: 100%;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .blog-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .blog-card img {
+      width: 100%;
+      height: auto;
+      margin-top: 15px;
+      border-radius: 8px;
+      transition: transform 0.3s ease;
+    }
+
+    .blog-card:hover img {
+      transform: scale(1.03);
+    }
+
+    .blog-card p {
+      font-size: 16px;
+      color: #333;
+    }
+
+    .read-more-btn {
+      margin-top: 10px;
+    }
+
+    @media (max-width: 576px) {
+      .search-bar {
+        max-width: 100%;
+        padding: 0 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h2 class="title">Bloggy</h2>
+    <nav class="navbar navbar-expand-lg navbar-light">
+      <div class="container-fluid justify-content-center">
+        <ul class="navbar-nav gap-3">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <!-- 🔍 Search bar -->
+      <div class="search-bar text-center">
+        <input type="text" id="searchInput" class="form-control" placeholder="Search blog posts..." />
+      </div>
+
+      <div class="row" id="blogContainer">
+        <!-- Blog Post Template -->
+        <div class="col-12 col-md-6 col-lg-4 blog-item" data-aos="fade-up">
+          <div class="blog-card">
+            <h2 class="blog-title">The Wonders of Space</h2>
+            <p>Explore the mysteries of black holes, galaxies, and the endless universe in this space-focused article.</p>
+            <a href="#" class="btn btn-primary read-more-btn">Read More</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 blog-item" data-aos="fade-up" data-aos-delay="100">
+          <div class="blog-card">
+            <h2 class="blog-title">Climate Change and You</h2>
+            <p>Understand how climate change affects your daily life and what you can do to help reverse its impact.</p>
+            <a href="#" class="btn btn-primary read-more-btn">Read More</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 blog-item" data-aos="fade-up" data-aos-delay="200">
+          <div class="blog-card">
+            <h2 class="blog-title">The Science of Sleep</h2>
+            <p>Discover what happens to your body and brain when you sleep — and why it's so important.</p>
+            <a href="#" class="btn btn-primary read-more-btn">Read More</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 blog-item" data-aos="fade-up" data-aos-delay="300">
+          <div class="blog-card">
+            <h2 class="blog-title">AI in Everyday Life</h2>
+            <p>From smart assistants to recommendation engines, see how AI is already part of your routine.</p>
+            <a href="#" class="btn btn-primary read-more-btn">Read More</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 blog-item" data-aos="fade-up" data-aos-delay="400">
+          <div class="blog-card">
+            <h2 class="blog-title">Inside the Human Brain</h2>
+            <p>A quick dive into how the brain works — from neurons to neurotransmitters.</p>
+            <a href="#" class="btn btn-primary read-more-btn">Read More</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 blog-item" data-aos="fade-up" data-aos-delay="500">
+          <div class="blog-card">
+            <h2 class="blog-title">Renewable Energy Explained</h2>
+            <p>Learn the basics of solar, wind, and other renewable energy sources shaping our future.</p>
+            <a href="#" class="btn btn-primary read-more-btn">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <script>
+    AOS.init({ duration: 1000, once: true });
+
+    const searchInput = document.getElementById('searchInput');
+    const blogItems = document.querySelectorAll('.blog-item');
+
+    searchInput.addEventListener('input', function () {
+      const filter = this.value.toLowerCase();
+
+      blogItems.forEach(item => {
+        const title = item.querySelector('.blog-title').textContent.toLowerCase();
+        const text = item.querySelector('p').textContent.toLowerCase();
+
+        if (title.includes(filter) || text.includes(filter)) {
+          item.style.display = '';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
